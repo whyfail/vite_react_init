@@ -1,4 +1,24 @@
 minimumReleaseAgeExcludePrune: true
+minimumReleaseAgeExclude:
+  - '@orval/angular@8.55.0'
+  - '@orval/axios@8.55.0'
+  - '@orval/core@8.55.0'
+  - '@orval/effect@8.55.0'
+  - '@orval/fetch@8.55.0'
+  - '@orval/hono@8.55.0'
+  - '@orval/mcp@8.55.0'
+  - '@orval/mock@8.55.0'
+  - '@orval/pinia-colada@8.55.0'
+  - '@orval/query@8.55.0'
+  - '@orval/solid-start@8.55.0'
+  - '@orval/swr@8.55.0'
+  - '@orval/valibot@8.55.0'
+  - '@orval/zod@8.55.0'
+  - '@vitejs/plugin-legacy@8.2.6'
+  - immer@11.2.16
+  - orval@8.55.0
+  - vite@8.4.5
+
 trustPolicy: no-downgrade
 trustPolicyIgnoreAfter: 10080
 

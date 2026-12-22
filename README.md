@@ -44,17 +44,17 @@
 
 ## 🚀 技术栈
 
-- **构建工具**：Vite 8.4.1
+- **构建工具**：Vite 8.4.5
 - **前端框架**：React 19.3.1
 - **开发语言**：TypeScript 6.0.3
-- **路由管理**：React Router DOM 7.18.7
+- **路由管理**：React Router DOM 7.18.8
 - **状态管理**：Zustand 5.1.0
 - **UI 组件库**：shadcn/ui
 - **样式方案**：Tailwind CSS 4.3.5 + Less
-- **图标方案**：Heroicons + lucide-react 1.86.0
-- **代码规范**：ESLint 10.16.0
+- **图标方案**：Heroicons + lucide-react 1.94.0
+- **代码规范**：ESLint 10.17.0
 - **提交规范**：simple-git-hooks + lint-staged
-- **API 封装**：Axios 1.21.1
+- **API 封装**：Axios 1.22.0
 - **React Hooks**：ahooks 3.11.0
 
 ## 📦 快速开始
@@ -70,9 +70,9 @@
 ### 依赖升级兼容说明
 
 - Node.js 下限与 jsdom 的运行要求对齐为 24.15.0；CI 同时验证该最低版本与最新 24.x。
-- TypeScript 保持 6.0.3：TypeScript 7.0 暂不提供编程式 API，ESLint 的 TypeScript parser 仍需 TypeScript 6 API。
+- TypeScript 保持 6.0.3：ESLint 的 TypeScript parser peer 范围为 `>=4.8.4 <6.1.0`，暂不采用 TypeScript 7.x。
 - `@types/node` 保持在 24.x，与 Node.js 24 LTS 运行时基线一致。
-- Vite 8.4.1 声明的 `@vitejs/devtools` peer 范围为 `^0.7.1 || ^0.8.0`，因此 DevTools 保持在 0.8.3。
+- Vite 8.4.5 的 `@vitejs/devtools` peer 范围已包含 `^0.9.0`，DevTools 同步升至 0.9.2。
 
 ### 安装依赖
 
